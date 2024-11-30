@@ -11,18 +11,22 @@ The overall goal of this project is to build a simple/basic game engine for the 
 * Create a test suite for engine 
 
 # Development
+
 ## Phase 1
 * Basic C++ desktop windows application
 * Logging using spdlog
 * Basic interface built with ImGUI 
 * 3D rendering with basic lighting model (phong)
 * Import 3D models at runtime using assimp library.
+
 ## Phase 2 
 * More advanced Lighting model (Disney PBR)
+
 ## Phase 3
 * Add physics engine (Bullet)
+
 # Features
-* Deferred Rendering
+* Cluster Deferred Rendering
 * Physical Basic Rendering (BDRF)
 * Basic physics (Bullet Physics Engine)
 * Basic UI using ImGUI
