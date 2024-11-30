@@ -18,8 +18,8 @@ This page contains a of resources that were used in the development of Toy Engin
 * [Hazel Engine GitHub](https://github.com/TheCherno/Hazel)
 
 # Cluster Deffered Rendering
-[Cluster Deferred and Forward Shading](https://www.cse.chalmers.se/~uffe/clustered_shading_preprint.pdf)
-[Clustter Deferred Tutorial Repository] (https://github.com/DaveH355/clustered-shading)
-[Hybrid Rendering Engine](https://github.com/Angelo1211/HybridRenderingEngine)
+* [Cluster Deferred and Forward Shading](https://www.cse.chalmers.se/~uffe/clustered_shading_preprint.pdf)
+* [Clustter Deferred Tutorial Repository](https://github.com/DaveH355/clustered-shading)
+* [Hybrid Rendering Engine](https://github.com/Angelo1211/HybridRenderingEngine)
 
 # Spdlog
