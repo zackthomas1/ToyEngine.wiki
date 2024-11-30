@@ -6,7 +6,7 @@ This page contains a of resources that were used in the development of Toy Engin
 # OpenGL
 * [LearnchaOpenGL](https://learnopengl.com/)
 
-#Git/Github
+# Git/Github
 * [Pre-commit Hooks](https://www.danilucaci.com/blog/how-to-lint-and-test-code-using-git-pre-commit-hooks)
 
 # GLFW
