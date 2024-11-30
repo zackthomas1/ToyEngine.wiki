@@ -1,6 +1,6 @@
 This page contains a of resources that were used in the development of Toy Engine
 
-#Code Standards and Style
+# Code Standards and Style
 * [Google C++ Code Style](https://google.github.io/styleguide/cppguide.html#Comment_Style)
 
 # OpenGL
