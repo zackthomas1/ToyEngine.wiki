@@ -1,4 +1,4 @@
-****OpenGL: a formal specification of a graphics API that defines the layout and output of each function.
+**** OpenGL: a formal specification of a graphics API that defines the layout and output of each function.
 
 GLAD: an extension loading library that loads and sets all OpenGL's function pointers for us so we can use all (modern) OpenGL's functions.
 
