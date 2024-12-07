@@ -19,7 +19,7 @@ This page contains a of resources that were used in the development of Toy Engin
 * [Clustter Deferred Tutorial Repository](https://github.com/DaveH355/clustered-shading)
 * [Hybrid Rendering Engine](https://github.com/Angelo1211/HybridRenderingEngine)
 
-#Submodel
+# Submodel
 ## Spdlog
 * [Cherno Game Engine Series Logging](https://www.youtube.com/watch?v=dZr-53LAlOw&list=PLlrATfBNZ98dC-V-N3m0Go4deliWHPFwT&index=6)
 * [spdlog github repo](https://github.com/gabime/spdlog)
