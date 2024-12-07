@@ -12,7 +12,7 @@ The overall goal of this project is to build a simple/basic game engine for the 
 
 # Development
 
-## Phase 1
+## Phase 1 - Basic Desktop Application
 * Basic C++ desktop windows application
 * Logging using spdlog
 * Basic interface built with ImGUI 
