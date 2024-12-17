@@ -13,6 +13,10 @@ This page contains a of resources that were used in the development of Toy Engin
 * [Game Programming Patterns](https://payhip.com/b/iZRI)
 * [Hazel Game Engine Series](https://www.youtube.com/watch?v=JxIZbV_XjAs&list=PLlrATfBNZ98dC-V-N3m0Go4deliWHPFwT)
 * [Hazel Engine GitHub](https://github.com/TheCherno/Hazel)
+## Game Loop 
+* [Fix your Timestep](https://gafferongames.com/post/fix_your_timestep/)
+* [deWiTTERS Game Loop](https://dewitters.com/dewitters-gameloop/)
+* [MonoBehaviour Lifecycle](https://docs.unity3d.com/6000.0/Documentation/Manual/execution-order.html)
 
 # Cluster Deffered Rendering
 * [Cluster Deferred and Forward Shading](https://www.cse.chalmers.se/~uffe/clustered_shading_preprint.pdf)
