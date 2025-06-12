@@ -4,7 +4,7 @@ This page contains a of resources that were used in the development of Toy Engin
 * [Google C++ Code Style](https://google.github.io/styleguide/cppguide.html#Comment_Style)
 
 # OpenGL
-* [LearnchaOpenGL](https://learnopengl.com/)
+* [LearnOpenGL](https://learnopengl.com/)
 
 # Git/Github
 * [Pre-commit Hooks](https://www.danilucaci.com/blog/how-to-lint-and-test-code-using-git-pre-commit-hooks)
