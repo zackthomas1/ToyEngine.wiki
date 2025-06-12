@@ -18,7 +18,7 @@ This page contains a of resources that were used in the development of Toy Engin
 * [deWiTTERS Game Loop](https://dewitters.com/dewitters-gameloop/)
 * [MonoBehaviour Lifecycle](https://docs.unity3d.com/6000.0/Documentation/Manual/execution-order.html)
 
-# Cluster Deffered Rendering
+# Cluster Defered Rendering
 * [Cluster Deferred and Forward Shading](https://www.cse.chalmers.se/~uffe/clustered_shading_preprint.pdf)
 * [Clustter Deferred Tutorial Repository](https://github.com/DaveH355/clustered-shading)
 * [Hybrid Rendering Engine](https://github.com/Angelo1211/HybridRenderingEngine)
