@@ -39,6 +39,39 @@ Technologies
 * assimp - Model importing
 * bulletphysics - Physics library
 
+## Software Object Model
+
+* Is your game engine designed in an object-oriented manner?
+
+yes the engine in designed in an object-oriented manner
+
+* What language will you use? C? C++? Java? OCaml?
+
+C++
+
+* How will the static class hierarchy be organized? One giant monolithic
+hierarchy? Lots of loosely coupled components?
+
+* Will you use templates and policy-based design, or traditional polymorphism?
+
+Transitional polymorphism
+
+* How are objects referenced? Straight old pointers? Smart pointers?
+Handles?
+Smart Pointers
+
+* How will objects be uniquely identified? By address in memory only?
+By name? By a global unique identifier (GUID)?
+
+
+* How are the lifetimes of game objects managed?
+
+Resource Acquisition Is Initialization (RAII) - programming technique where the lifetime of a resource (like memory, files, or network connections) is tied to the lifetime of an object. Essentially, when an object is created (initialized), it acquires the resource, and when the object is destroyed (goes out of scope or is explicitly deleted), the resource is automatically released. 
+
+* How are the states of the game objects simulated over time?
+
+
+
 
 
 
