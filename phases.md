@@ -30,7 +30,11 @@ Establish the core architecture and fundamental systems needed for a functioning
 - [x] **OpenGL Context**: OpenGL context creation and management
 - [x] **Shader System**: Shader compilation, linking, and uniform management
 - [x] **Basic Primitives**: Triangle and quad rendering
-- [ ] **Vertex Management**: Vertex buffer and array objects
+- [ ] **Render Primitives Management**: Create API agnostic abstraction for low-level data primitives
+    - [ ] Vertex buffer:
+    - [ ] Index buffer:
+    - [ ] Frame buffer:
+    - [x] Uniform buffer:
 - [x] **Basic Camera**: Simple camera implementation with view/projection matrices
 
 #### 1.3 Input System
