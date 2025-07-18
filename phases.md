@@ -85,7 +85,9 @@ Implement a complete 3D rendering pipeline with support for meshes, textures, an
 #### 2.3 Scene Management
 - [x] **Scene Graph**: Hierarchical scene organization
 - [x] **Transform System**: Position, rotation, and scale management
-- [ ] **Basic Culling**: View frustum culling for performance
+- [ ] **Basic Culling**: Implement foundational techniques to improve rendering efficiency by excluding non-visible geometry from the pipeline.
+    - [ ] **Back Face Culling**: Integrate a system to automatically discard polygons facing away from the camera, reducing unnecessary draw calls and improving performance.
+    - [ ] **View Frustum**: Develop logic to exclude objects outside the camera's viewing volume, ensuring only potentially visible objects are processed and rendered.
 - [ ] **Render Queue**: Organized rendering order and state management
 
 #### 2.4 Asset Pipeline
@@ -123,7 +125,6 @@ Add advanced rendering features and improve engine capabilities for more complex
 - [ ] **Deferred Rendering**: Efficient multi-light rendering
 - [ ] **Instanced Rendering**: Efficient rendering of multiple objects
 - [ ] **Blending**: Support for transparent and additive blending modes
-- [ ] **Back Face Culling**
 
 #### 3.2 Particle System
 - [ ] **Particle System Core**: Engine for spawning, updating, and rendering particles
