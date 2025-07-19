@@ -81,6 +81,7 @@ Implement a complete 3D rendering pipeline with support for meshes, textures, an
 - [x] **Light Types**: Directional, point, and spot lights
 - [x] **Material System**: Diffuse, specular, and normal mapping
 - [x] **Shader Library**: Organized shader management and compilation
+- [ ] **Cube Map**
 
 #### 2.3 Scene Management
 - [x] **Scene Graph**: Hierarchical scene organization
