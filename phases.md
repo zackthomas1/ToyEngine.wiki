@@ -126,6 +126,7 @@ Add advanced rendering features and improve engine capabilities for more complex
 - [ ] **Deferred Rendering**: Efficient multi-light rendering
 - [ ] **Instanced Rendering**: Efficient rendering of multiple objects
 - [ ] **Blending**: Support for transparent and additive blending modes
+- [ ] **Anti-Aliasing**: Techniques like MSAA, FXAA, or TAA for smoother visuals
 
 #### 3.2 Particle System
 - [ ] **Particle System Core**: Engine for spawning, updating, and rendering particles
