@@ -244,6 +244,7 @@ Prioritize support for Linux and DirectX.
 
 #### 5.2 Graphics API Support
 - [ ] **Vulkan Backend**: Modern graphics API for better performance
+    - [ ] **Pipeline State Object (PSO)**:
 - [ ] **DirectX 12 Support**: Windows-specific graphics optimization
 - [ ] **Metal Support**: macOS and iOS graphics integration
 - [ ] **OpenGL ES**: Mobile graphics API support
