@@ -72,6 +72,9 @@ Implement a complete 3D rendering pipeline with support for meshes, textures, an
 #### 2.1 3D Rendering
 - [x] **3D Mathematics**: GLM integration for vectors, matrices, and transformations
 - [x] **Camera System**: Perspective and orthographic cameras with smooth movement
+    - [x] **Fly Camera**: Implement a camera system that allows free movement and rotation in 3D space, enabling intuitive navigation similar to first-person controls. Supports smooth translation and rotation using keyboard and mouse input.
+    - [x] **Orthographic Camera**: Provide a camera mode that renders scenes without perspective distortion, useful for 2D games, UI overlays, and technical visualization. Includes adjustable view bounds and zoom functionality.
+    - [ ] **Orbit Camera**: Develop a camera that orbits around a target point, allowing users to inspect objects from any angle. Supports adjustable distance, rotation, and smooth transitions for enhanced scene exploration.
 - [x] **Mesh Rendering**: Vertex buffer objects for complex geometry
 - [x] **Model Loading**: Basic OBJ model loading with Assimp
 - [x] **Texture System**: Texture loading, binding, and management
@@ -81,7 +84,9 @@ Implement a complete 3D rendering pipeline with support for meshes, textures, an
 - [x] **Light Types**: Directional, point, and spot lights
 - [x] **Material System**: Diffuse, specular, and normal mapping
 - [x] **Shader Library**: Organized shader management and compilation
-- [ ] **Cube Map**
+- [x] **Texture Cube Map**: Add support for cube map textures, enabling the use of six-sided images for advanced rendering effects.
+    - [x] **Skybox**: Render a distant background using a cube map to simulate an immersive environment around the scene.
+    - [x] **Environment Mapping**: Use cube maps to achieve reflections and refractions on surfaces by sampling the surrounding environment.
 
 #### 2.3 Scene Management
 - [x] **Scene Graph**: Hierarchical scene organization
@@ -244,7 +249,6 @@ Prioritize support for Linux and DirectX.
 
 #### 5.2 Graphics API Support
 - [ ] **Vulkan Backend**: Modern graphics API for better performance
-    - [ ] **Pipeline State Object (PSO)**:
 - [ ] **DirectX 12 Support**: Windows-specific graphics optimization
 - [ ] **Metal Support**: macOS and iOS graphics integration
 - [ ] **OpenGL ES**: Mobile graphics API support
