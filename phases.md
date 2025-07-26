@@ -92,7 +92,7 @@ Implement a complete 3D rendering pipeline with support for meshes, textures, an
 - [x] **Scene Graph**: Hierarchical scene organization
 - [x] **Transform System**: Position, rotation, and scale management
 - [ ] **Basic Culling**: Implement foundational techniques to improve rendering efficiency by excluding non-visible geometry from the pipeline.
-    - [ ] **Back Face Culling**: Integrate a system to automatically discard polygons facing away from the camera, reducing unnecessary draw calls and improving performance.
+    - [x] **Back Face Culling**: Integrate a system to automatically discard polygons facing away from the camera, reducing unnecessary draw calls and improving performance.
     - [ ] **View Frustum**: Develop logic to exclude objects outside the camera's viewing volume, ensuring only potentially visible objects are processed and rendered.
 - [ ] **Render Queue**: Organized rendering order and state management
 
