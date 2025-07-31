@@ -31,9 +31,9 @@ Establish the core architecture and fundamental systems needed for a functioning
 - [x] **Shader System**: Shader compilation, linking, and uniform management
 - [x] **Basic Primitives**: Triangle and quad rendering
 - [ ] **Render Primitives Management**: Create API-agnostic abstractions for managing low-level graphics data structures, enabling flexible backend support and easier engine extension.
-    - [ ] **Vertex Buffer**: Implement a generic interface for storing and uploading vertex data to the GPU, supporting multiple graphics APIs.
-    - [ ] **Index Buffer**: Provide an abstraction for managing index data used in efficient geometry rendering, decoupled from specific graphics backends.
-    - [ ] **Frame Buffer**: Design a cross-platform system for off-screen rendering targets, supporting features like render-to-texture and post-processing.
+    - [x] **Vertex Buffer**: Implement a generic interface for storing and uploading vertex data to the GPU, supporting multiple graphics APIs.
+    - [x] **Index Buffer**: Provide an abstraction for managing index data used in efficient geometry rendering, decoupled from specific graphics backends.
+    - [x] **Frame Buffer**: Design a cross-platform system for off-screen rendering targets, supporting features like render-to-texture and post-processing.
     - [x] **Uniform Buffer**: Integrate a unified buffer system for passing structured data to shaders, allowing efficient updates and compatibility across APIs.
 - [x] **Basic Camera**: Simple camera implementation with view/projection matrices
 
