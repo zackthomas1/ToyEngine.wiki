@@ -30,7 +30,7 @@ Establish the core architecture and fundamental systems needed for a functioning
 - [x] **OpenGL Context**: OpenGL context creation and management
 - [x] **Shader System**: Shader compilation, linking, and uniform management
 - [x] **Basic Primitives**: Triangle and quad rendering
-- [ ] **Render Primitives Management**: Create API-agnostic abstractions for managing low-level graphics data structures, enabling flexible backend support and easier engine extension.
+- [x] **Render Primitives Management**: Create API-agnostic abstractions for managing low-level graphics data structures, enabling flexible backend support and easier engine extension.
     - [x] **Vertex Buffer**: Implement a generic interface for storing and uploading vertex data to the GPU, supporting multiple graphics APIs.
     - [x] **Index Buffer**: Provide an abstraction for managing index data used in efficient geometry rendering, decoupled from specific graphics backends.
     - [x] **Frame Buffer**: Design a cross-platform system for off-screen rendering targets, supporting features like render-to-texture and post-processing.
@@ -46,6 +46,9 @@ Establish the core architecture and fundamental systems needed for a functioning
 #### 1.4 Development Tools
 - [x] **Logging System**: Comprehensive logging with spdlog integration
 - [ ] **Debug Utilities**: Basic debugging tools and assertions
+- [ ] **Instrumentation**: Add tools to provides insight into system performance, enabling monitoring, analyzing, and optimizing rendering pipeline.
+    - [ ] **Draw Statistics**: draw calls, instances, actual instances meshes, draws saved.
+    - [ ] **Pipeline Statistics**: Input assembly vertices, input assembly primatives, vertex shader invocations, clipping, primitives, fragment shader invocations, geometry shader invocations.
 - [x] **Build System**: Premake5 configuration and project generation
 
 ### Success Criteria
