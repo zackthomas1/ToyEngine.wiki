@@ -98,6 +98,8 @@ Implement a complete 3D rendering pipeline with support for meshes, textures, an
     - [x] **Back Face Culling**: Integrate a system to automatically discard polygons facing away from the camera, reducing unnecessary draw calls and improving performance.
     - [ ] **View Frustum**: Develop logic to exclude objects outside the camera's viewing volume, ensuring only potentially visible objects are processed and rendered.
 - [ ] **Render Queue**: Organized rendering order and state management
+- [ ] **Event Queue**: Refactor event system to utilize a queueing system. Currently events are handled in an immediate blocking-mode.
+    - [ ] **Event Enrichment**: Allow higher-level layers/systems to provide additional data to event before passing to lower-level/target systems.
 
 #### 2.4 Asset Pipeline
 - [ ] **Resource Manager**: Centralized asset loading and caching
