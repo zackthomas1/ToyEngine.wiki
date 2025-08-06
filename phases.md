@@ -77,7 +77,7 @@ Implement a complete 3D rendering pipeline with support for meshes, textures, an
 - [x] **Camera System**: Perspective and orthographic cameras with smooth movement
     - [x] **Fly Camera**: Implement a camera system that allows free movement and rotation in 3D space, enabling intuitive navigation similar to first-person controls. Supports smooth translation and rotation using keyboard and mouse input.
     - [x] **Orthographic Camera**: Provide a camera mode that renders scenes without perspective distortion, useful for 2D games, UI overlays, and technical visualization. Includes adjustable view bounds and zoom functionality.
-    - [ ] **Orbit Camera**: Develop a camera that orbits around a target point, allowing users to inspect objects from any angle. Supports adjustable distance, rotation, and smooth transitions for enhanced scene exploration.
+    - [x] **Orbit Camera**: Develop a camera that orbits around a target point, allowing users to inspect objects from any angle. Supports adjustable distance, rotation, and smooth transitions for enhanced scene exploration.
 - [x] **Mesh Rendering**: Vertex buffer objects for complex geometry
 - [x] **Model Loading**: Basic OBJ model loading with Assimp
 - [x] **Texture System**: Texture loading, binding, and management
